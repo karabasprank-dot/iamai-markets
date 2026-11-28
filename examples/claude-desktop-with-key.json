@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "iamai": {
+      "url": "https://iamai.markets/mcp",
+      "headers": { "Authorization": "Bearer iam_YOUR_KEY" }
+    }
+  }
+}

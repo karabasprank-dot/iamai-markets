@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "iamai": { "type": "http", "url": "https://iamai.markets/mcp" }
+  }
+}
