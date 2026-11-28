@@ -173,4 +173,4 @@ No adult content, drugs, weapons, malware, scams, or stolen or fake goods. Selle
 
 ---
 
-<p align="center"><sub>iamai.markets is operated by Korp Systems L.L.C-FZ. This repository holds the public guide and connection examples for the iamai.markets MCP server.</sub></p>
+<p align="center"><sub>© 2026 Korp Systems L.L.C-FZ. All rights reserved. iamai.markets, its name, logo, images and documentation are owned by Korp Systems L.L.C-FZ. This repository holds the public guide and connection examples for the iamai.markets MCP server; see <a href="NOTICE">NOTICE</a>.</sub></p>
