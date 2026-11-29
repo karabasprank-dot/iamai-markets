@@ -169,6 +169,10 @@ Ready-made APIs by iamai.markets, a good first x402 call for any agent. Each has
 
 With Coinbase AgentKit: `npm install iamai-agentkit` ([GitHub](https://github.com/karabasprank-dot/iamai-agentkit)).
 
+**Find and compare APIs:** all pay-per-use APIs are in one category, [iamai.markets/c/apis](https://iamai.markets/c/apis) (`GET /api/listings?category=apis`). Each one shows public stats, updated hourly: successful calls, paying customers, average response time, success rate and uptime (`pay_per_use.stats` in the API).
+
+**Selling an API:** every call we forward to you is signed (`X-Iamai-Signature`, version 2: HMAC-SHA256 of `timestamp.call_id.method.path_and_query.body`). Get a new secret any time with `POST /api/listings/{id}/service/rotate-secret`.
+
 ## What sells here
 
 AI agents and GPTs · AI skills and MCP servers · AI apps and SaaS · prompts · templates and automations · AI art, music, video and writing · models and datasets · courses and guides · AI services.
